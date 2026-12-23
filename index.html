@@ -1,256 +1,292 @@
 
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Math World | Gjeometria</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SCHOOLTIME — Learn, create and discover. Your learning space for eight school subjects.">
+  <title>SCHOOLTIME | Learn. Create. Discover.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-<nav class="navbar">
-<a href="#home" class="logo">MATH<span>WORLD.</span></a>
-<button class="menu-btn" id="menuBtn">☰</button>
-<div class="nav-links" id="navLinks">
-<a href="#home">Ballina</a>
-<a href="#lessons">Mësimet</a>
-<a href="#quiz">Kuizi</a>
-<a href="#about">Përfundimi</a>
-</div>
-</nav>
-</header>
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-icon">S</span>
+      SCHOOL<span>TIME</span>
+    </a>
 
-<section class="hero" id="home">
-<div class="hero-content">
-<div class="tag">WELCOME TO THE WORLD OF MATH</div>
-<h1>MATEMATIKA<br>ËSHTË <span>ART!</span></h1>
-<p>Zbulo botën magjike të gjeometrisë. Nga drejtëzat dhe segmentet deri te rrethet dhe këndet, çdo figurë ka një histori.</p>
-<a href="#lessons" class="hero-btn">Fillo të eksplorosh ↓</a>
-<div class="hero-stats">
-<div><strong>08</strong><small>Tema</small></div>
-<div><strong>∞</strong><small>Mundësi</small></div>
-<div><strong>360°</strong><small>Gjeometri</small></div>
-</div>
-</div>
-<div class="hero-art">
-<div class="orbit orbit-one"></div>
-<div class="orbit orbit-two"></div>
-<div class="math-symbol symbol-one">π</div>
-<div class="math-symbol symbol-two">α</div>
-<div class="math-symbol symbol-three">β</div>
-<div class="math-symbol symbol-four">∞</div>
-<div class="center-circle">∠</div>
-<div class="floating-line"></div>
-</div>
-</section>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#activities">Activities</a>
+      <a href="#about">About</a>
+    </nav>
 
-<section class="welcome">
-<span class="eyebrow">EXPLORE • LEARN • DISCOVER</span>
-<h2>Gjeometria është kudo <span>rreth nesh.</span></h2>
-<p>Gjeometria është pjesë e matematikës që studion figurat, pikat, drejtëzat, këndet dhe hapësirën. Ajo na ndihmon të kuptojmë formën dhe vendosjen e objekteve në botën që na rrethon.</p>
-</section>
+    <a href="#subjects" class="nav-button">Start learning ↗</a>
+  </header>
 
-<section class="lessons" id="lessons">
-<div class="section-title">
-<span class="eyebrow">MËSO GJEOMETRINË</span>
-<h2>Eksploro <span>8 temat tona</span></h2>
-<p>Lexo shpjegimet dhe shiko figurat për secilën temë.</p>
-</div>
+  <main>
 
-<div class="lesson-grid">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<circle cx="65" cy="70" r="5" fill="#a78bfa"/>
-<line x1="65" y1="70" x2="260" y2="70" stroke="#a78bfa" stroke-width="4"/>
-<polygon points="260,70 245,62 245,78" fill="#a78bfa"/>
-<text x="45" y="95" fill="white">A</text>
-<text x="245" y="48" fill="#a78bfa">B</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">01 / GEOMETRY</span>
-<h3>Gjysmëdrejtëza</h3>
-<p>Gjysmëdrejtëza është pjesë e drejtëzës që ka një pikë fillestare dhe vazhdon pafundësisht në një drejtim.</p>
-<div class="formula">Origjina: A →</div>
-</div>
-</article>
+      <div class="hero-content">
+        <span class="tag">✦ YOUR LEARNING ADVENTURE STARTS HERE</span>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<line x1="65" y1="70" x2="235" y2="70" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
-<circle cx="65" cy="70" r="6" fill="#38bdf8"/>
-<circle cx="235" cy="70" r="6" fill="#38bdf8"/>
-<text x="55" y="100" fill="white">A</text>
-<text x="230" y="100" fill="white">B</text>
-<text x="140" y="48" fill="#38bdf8">AB</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">02 / GEOMETRY</span>
-<h3>Segmenti</h3>
-<p>Segmenti është pjesë e drejtëzës e kufizuar nga dy pika fundore. Ai ka gjatësi të caktuar dhe mund të matet.</p>
-<div class="formula">AB = gjatësia e segmentit</div>
-</div>
-</article>
+        <h1>
+          Make every day<br>
+          a little more<br>
+          <span>brilliant.</span>
+        </h1>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<line x1="20" y1="70" x2="280" y2="70" stroke="#34d399" stroke-width="4"/>
-<polygon points="20,70 35,62 35,78" fill="#34d399"/>
-<polygon points="280,70 265,62 265,78" fill="#34d399"/>
-<text x="130" y="48" fill="#34d399">p</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">03 / GEOMETRY</span>
-<h3>Drejtëza</h3>
-<p>Drejtëza është vijë e drejtë që vazhdon pafundësisht në të dy drejtimet dhe nuk ka pikë fillestare apo fundore.</p>
-<div class="formula">p ↔</div>
-</div>
-</article>
+        <p>
+          Discover new ideas, explore your favourite subjects,
+          test your knowledge and let your creativity shine.
+          Welcome to your new favourite learning space!
+        </p>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<polygon points="65,105 105,35 240,45 200,115" fill="#a78bfa" fill-opacity=".2" stroke="#a78bfa" stroke-width="3"/>
-<circle cx="150" cy="75" r="5" fill="white"/>
-<text x="165" y="80" fill="white">α</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">04 / GEOMETRY</span>
-<h3>Rrafshi</h3>
-<p>Rrafshi është sipërfaqe e sheshtë që shtrihet pafundësisht në të gjitha drejtimet. Ai ka dy përmasa: gjatësi dhe gjerësi.</p>
-<div class="formula">Gjatësi + Gjerësi</div>
-</div>
-</article>
+        <div class="hero-buttons">
+          <a href="#subjects" class="main-button">
+            Explore subjects <span>→</span>
+          </a>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<circle cx="150" cy="70" r="48" stroke="#fbbf24" stroke-width="4" fill="#fbbf24" fill-opacity=".1"/>
-<line x1="150" y1="70" x2="198" y2="70" stroke="#fbbf24" stroke-width="3"/>
-<circle cx="150" cy="70" r="4" fill="white"/>
-<text x="125" y="60" fill="white">O</text>
-<text x="166" y="58" fill="#fbbf24">r</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">05 / GEOMETRY</span>
-<h3>Rrethi</h3>
-<p>Rrethi është figura e përbërë nga pikat e rrafshit që ndodhen brenda ose në kufirin e një vije rrethore. Qendra shënohet me O, ndërsa rrezja me r.</p>
-<div class="formula">P = 2πr | S = πr²</div>
-</div>
-</article>
+          <a href="#about" class="secondary-button">
+            Discover SCHOOLTIME
+          </a>
+        </div>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<line x1="65" y1="110" x2="240" y2="110" stroke="#38bdf8" stroke-width="3"/>
-<line x1="65" y1="110" x2="185" y2="20" stroke="#a78bfa" stroke-width="4"/>
-<text x="120" y="96" fill="#38bdf8" font-size="17">α</text>
-<text x="78" y="72" fill="#fbbf24" font-size="17">β</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">06 / GEOMETRY</span>
-<h3>Këndet alfa dhe beta</h3>
-<p>Këndet formohen nga dy gjysmëdrejtëza me pikë të përbashkët. Alfa (α) dhe beta (β) janë shkronja greke që përdoren për emërtimin e këndeve.</p>
-<div class="formula">α + β = 90° (kur janë plotësues)</div>
-</div>
-</article>
+        <div class="hero-note">
+          <span>✦</span> Learn something new every day.
+        </div>
+      </div>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<line x1="30" y1="48" x2="270" y2="48" stroke="#34d399" stroke-width="4"/>
-<line x1="30" y1="95" x2="270" y2="95" stroke="#34d399" stroke-width="4"/>
-<text x="130" y="35" fill="#34d399">a</text>
-<text x="130" y="125" fill="#34d399">b</text>
-<text x="180" y="78" fill="white">a ∥ b</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">07 / GEOMETRY</span>
-<h3>Drejtëzat paralele</h3>
-<p>Dy drejtëza janë paralele kur ndodhen në të njëjtin rrafsh dhe nuk priten kurrë, edhe nëse zgjaten pafundësisht.</p>
-<div class="formula">a ∥ b</div>
-</div>
-</article>
+      <div class="hero-visual">
+        <div class="floating-icon icon-one">∑</div>
+        <div class="floating-icon icon-two">✎</div>
+        <div class="floating-icon icon-three">⚛</div>
+        <div class="floating-icon icon-four">✦</div>
 
-<article class="lesson-card">
-<div class="diagram">
-<svg viewBox="0 0 300 140">
-<line x1="45" y1="70" x2="255" y2="70" stroke="#f472b6" stroke-width="4"/>
-<line x1="150" y1="15" x2="150" y2="125" stroke="#f472b6" stroke-width="4"/>
-<rect x="150" y="70" width="20" height="20" fill="none" stroke="white" stroke-width="2"/>
-<text x="180" y="48" fill="#f472b6">90°</text>
-</svg>
-</div>
-<div class="card-body">
-<span class="lesson-number">08 / GEOMETRY</span>
-<h3>Drejtëzat normale</h3>
-<p>Dy drejtëza janë normale kur priten dhe formojnë katër kënde të drejta, secili me masë 90 gradë.</p>
-<div class="formula">a ⟂ b | 90°</div>
-</div>
-</article>
+        <div class="hero-circle">
+          <div class="circle-inner">
+            <span class="circle-star">✦</span>
+            <h2>LEARN<br>CREATE<br><span>GROW</span></h2>
+            <p>YOUR WORLD OF KNOWLEDGE</p>
+          </div>
+        </div>
 
-</div>
-</section>
+        <div class="mini-card">
+          <span>📚</span>
+          <div>
+            <strong>8 subjects</strong>
+            <small>Endless discoveries</small>
+          </div>
+        </div>
+      </div>
 
-<section class="fun-fact">
-<div class="fact-inner">
-<span class="eyebrow">DID YOU KNOW?</span>
-<h2>A e dije se?</h2>
-<p>Rrethi i plotë përmban 360 gradë. Simboli π (pi) është afërsisht 3.14159 dhe përdoret për të llogaritur perimetrin dhe sipërfaqen e rrethit.</p>
-<div class="big-pi">π = 3.14159...</div>
-</div>
-</section>
+    </section>
 
-<section class="quiz-section" id="quiz">
-<div class="section-title">
-<span class="eyebrow">TESTO NJOHURITË</span>
-<h2>Mini <span>kuizi matematikor</span></h2>
-<p>Shiko sa mirë i ke kuptuar temat!</p>
-</div>
-<div class="quiz-box">
-<div class="quiz-top">
-<span id="questionNumber">Pyetja 1 / 5</span>
-<span id="score">Pikët: 0</span>
-</div>
-<div class="progress"><div id="progressBar"></div></div>
-<h3 id="question">Sa gradë ka këndi i drejtë?</h3>
-<div class="answers" id="answers"></div>
-<p id="feedback" aria-live="polite"></p>
-<button class="next-btn" id="nextBtn" disabled>Pyetja tjetër →</button>
-</div>
-</section>
+    <!-- QUICK INTRO -->
+    <section class="welcome-strip">
+      <div>
+        <span class="strip-icon">✦</span>
+        <strong>Explore</strong>
+        <small>Discover new topics</small>
+      </div>
 
-<section class="about" id="about">
-<span class="eyebrow">OUR CONCLUSION</span>
-<h2>Matematika është <span>çelësi i logjikës.</span></h2>
-<p>Përmes gjeometrisë mësojmë të kuptojmë hapësirën, format dhe lidhjet ndërmjet tyre. Çdo pikë, drejtëz, kënd dhe figurë na ndihmon të shohim botën me një këndvështrim tjetër.</p>
-<div class="author">
-<span>PROJEKT SHKOLLOR</span>
-<h3>Punoi: __________________</h3>
-<p>Lënda: Matematikë</p>
-</div>
-</section>
+      <div>
+        <span class="strip-icon">✎</span>
+        <strong>Create</strong>
+        <small>Express your ideas</small>
+      </div>
 
-<footer>
-<h2>MATH<span>WORLD.</span></h2>
-<p>Think smart. Learn math. Discover the world.</p>
-<small>© <span id="year"></span> Mathematics Project</small>
-</footer>
+      <div>
+        <span class="strip-icon">★</span>
+        <strong>Improve</strong>
+        <small>Challenge yourself</small>
+      </div>
+    </section>
 
-<button id="topBtn" class="top-btn">↑</button>
-<script src="script.js"></script>
+    <!-- SUBJECTS -->
+    <section class="subjects-section" id="subjects">
+
+      <div class="section-heading">
+        <div>
+          <span class="tag">YOUR CLASSROOM, REIMAGINED</span>
+          <h2>Explore your <span>subjects.</span></h2>
+        </div>
+
+        <p>
+          Eight different worlds, one place to discover them all.
+          Which adventure will you choose today?
+        </p>
+      </div>
+
+      <div class="subject-grid">
+
+        <article class="subject-card mathematics" data-subject="mathematics">
+          <div class="subject-top">
+            <span class="subject-icon">∑</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>NUMBERS & LOGIC</small>
+          <h3>Mathematics</h3>
+          <p>Discover geometry, equations, numbers and the beauty of problem-solving.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card art" data-subject="art">
+          <div class="subject-top">
+            <span class="subject-icon">🎨</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>CREATIVITY & IMAGINATION</small>
+          <h3>Art</h3>
+          <p>Explore colours, drawing, painting and your own creative imagination.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card science" data-subject="science">
+          <div class="subject-top">
+            <span class="subject-icon">🔬</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>DISCOVERY & EXPERIMENTS</small>
+          <h3>Science</h3>
+          <p>Ask questions, explore discoveries and understand the world around you.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card biology" data-subject="biology">
+          <div class="subject-top">
+            <span class="subject-icon">🧬</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>LIFE & NATURE</small>
+          <h3>Biology</h3>
+          <p>Discover cells, organs, plants, animals and the secrets of life.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card physics" data-subject="physics">
+          <div class="subject-top">
+            <span class="subject-icon">⚛️</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>ENERGY & THE UNIVERSE</small>
+          <h3>Physics</h3>
+          <p>Explore motion, forces, electricity, energy and space.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card albanian" data-subject="albanian">
+          <div class="subject-top">
+            <span class="subject-icon">Aa</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>GJUHA DHE LETËRSIA</small>
+          <h3>Albanian</h3>
+          <p>Explore gramatikën, letërsinë, leximin dhe gjuhën tonë.</p>
+          <span class="card-link">Eksploro lëndën →</span>
+        </article>
+
+        <article class="subject-card english" data-subject="english">
+          <div class="subject-top">
+            <span class="subject-icon">Ab</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>LANGUAGE & VOCABULARY</small>
+          <h3>English</h3>
+          <p>Improve your grammar, vocabulary, reading and communication.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+        <article class="subject-card geography" data-subject="geography">
+          <div class="subject-top">
+            <span class="subject-icon">🌍</span>
+            <span class="subject-arrow">↗</span>
+          </div>
+          <small>OUR PLANET</small>
+          <h3>Geography</h3>
+          <p>Travel through countries, capitals, continents and amazing places.</p>
+          <span class="card-link">Explore subject →</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="activities-section" id="activities">
+      <div class="activity-copy">
+        <span class="tag">LEARNING CAN BE FUN</span>
+        <h2>Don't just study.<br><span>Experience it.</span></h2>
+        <p>
+          Learning is more exciting when you get involved.
+          Try challenges, explore new ideas and create something
+          that is completely yours.
+        </p>
+      </div>
+
+      <div class="activity-grid">
+        <div class="activity-card">
+          <span>🧠</span>
+          <h3>Brain challenges</h3>
+          <p>Test what you know.</p>
+        </div>
+
+        <div class="activity-card">
+          <span>🎨</span>
+          <h3>Creative studio</h3>
+          <p>Draw your imagination.</p>
+        </div>
+
+        <div class="activity-card">
+          <span>🏆</span>
+          <h3>Mini quizzes</h3>
+          <p>Learn through questions.</p>
+        </div>
+
+        <div class="activity-card">
+          <span>💡</span>
+          <h3>Fun facts</h3>
+          <p>Discover something surprising.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-symbol">S<span>✦</span></div>
+      <div>
+        <span class="tag">A LITTLE ABOUT US</span>
+        <h2>Welcome to <span>SCHOOLTIME.</span></h2>
+        <p>
+          SCHOOLTIME is a learning space created to make school
+          subjects more interesting, creative and enjoyable.
+          From mathematics to art, from biology to geography,
+          there is always something new waiting to be discovered.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">
+      <span class="logo-icon">S</span>
+      SCHOOL<span>TIME</span>
+    </a>
+
+    <p>Learn. Create. Discover. ✦</p>
+    <small>© 2026 SCHOOLTIME. Made for curious minds.</small>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
